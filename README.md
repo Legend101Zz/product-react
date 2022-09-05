@@ -76,3 +76,6 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 
 ### 2022-08-13
 - Extract the graceful shutdown so the two paths can no longer disagree.
+
+### 2022-09-05
+- Rewrite the input validation so the message is written once and read by everyone.
