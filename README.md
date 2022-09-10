@@ -79,3 +79,6 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 
 ### 2022-09-05
 - Rewrite the input validation so the message is written once and read by everyone.
+
+### 2022-09-10
+- Extract the log line so a truncated input is rejected rather than silently accepted.
