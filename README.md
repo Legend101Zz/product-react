@@ -82,3 +82,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 
 ### 2022-09-10
 - Extract the log line so a truncated input is rejected rather than silently accepted.
+
+### 2022-10-17
+- Validate the null check so the two paths can no longer disagree.
+- Validate the read path so the slow path is only taken when it is needed.
