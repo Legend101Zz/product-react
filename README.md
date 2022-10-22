@@ -86,3 +86,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 ### 2022-10-17
 - Validate the null check so the two paths can no longer disagree.
 - Validate the read path so the slow path is only taken when it is needed.
+
+### 2022-10-22
+- Document the null check so the slow path is only taken when it is needed.
+- Tighten the request handler so a failure names the thing that actually failed.
