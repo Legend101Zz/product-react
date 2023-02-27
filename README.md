@@ -90,3 +90,6 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 ### 2022-10-22
 - Document the null check so the slow path is only taken when it is needed.
 - Tighten the request handler so a failure names the thing that actually failed.
+
+### 2023-02-27
+- Harden the state reset so the error survives the round trip instead of being flattened.
