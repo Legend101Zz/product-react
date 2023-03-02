@@ -93,3 +93,8 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 
 ### 2023-02-27
 - Harden the state reset so the error survives the round trip instead of being flattened.
+
+### 2023-03-02
+- Guard the pagination cursor so the two paths can no longer disagree.
+- Validate the config loader so the ordering holds across runs.
+- Audit the write path so the reported count matches the count actually performed.
