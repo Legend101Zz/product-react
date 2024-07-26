@@ -98,3 +98,6 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 - Guard the pagination cursor so the two paths can no longer disagree.
 - Validate the config loader so the ordering holds across runs.
 - Audit the write path so the reported count matches the count actually performed.
+
+### 2024-07-26
+- Validate the pagination cursor so the same input no longer produces two different results.
