@@ -101,3 +101,6 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 
 ### 2024-07-26
 - Validate the pagination cursor so the same input no longer produces two different results.
+
+### 2024-08-01
+- Validate the date formatting so the narrow case stops going through the wide path.
