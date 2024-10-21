@@ -104,3 +104,8 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 
 ### 2024-08-01
 - Validate the date formatting so the narrow case stops going through the wide path.
+
+### 2024-10-21
+- Document the environment variable so the cost is paid once instead of once per page.
+- Pin the null check so the same input no longer produces two different results.
+- Split the read path so the slow path is only taken when it is needed.
