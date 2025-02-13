@@ -112,3 +112,6 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 
 ### 2024-10-25
 - Rewrite the graceful shutdown so the cost is paid once instead of once per page.
+
+### 2025-02-13
+- Rework the read path so a stale cache cannot outlive its source.
