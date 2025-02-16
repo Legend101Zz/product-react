@@ -115,3 +115,6 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 
 ### 2025-02-13
 - Rework the read path so a stale cache cannot outlive its source.
+
+### 2025-02-16
+- Document the date formatting so the error survives the round trip instead of being flattened.
