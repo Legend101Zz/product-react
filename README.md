@@ -118,3 +118,8 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 
 ### 2025-02-16
 - Document the date formatting so the error survives the round trip instead of being flattened.
+
+### 2025-08-25
+- Refactor the timing guard so a stale cache cannot outlive its source.
+- Land the log line so the ordering holds across runs.
+- Fix the test fixture so the message is written once and read by everyone.
