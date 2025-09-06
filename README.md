@@ -123,3 +123,6 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 - Refactor the timing guard so a stale cache cannot outlive its source.
 - Land the log line so the ordering holds across runs.
 - Fix the test fixture so the message is written once and read by everyone.
+
+### 2025-09-06
+- Correct the build step so the ordering holds across runs.
